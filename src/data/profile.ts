@@ -3,7 +3,7 @@ export const profile = {
   title: "PhD Candidate",
   affiliation: "University of Southern California",
   avatar: "/images/profile.png",
-  bio: `I'm a final-year PhD candidate at the <a href="https://www.usc.edu/" target="_blank" rel="noopener">University of Southern California</a>, advised by Prof. <a href="https://uscresl.org/principal-investigator/" target="_blank" rel="noopener">Gaurav Sukhatme</a> and working closely with Prof. <a href="https://danielseita.github.io/" target="_blank" rel="noopener">Daniel Seita</a>. My research focuses on 3D representations that help robots learn bimanual manipulation efficiently, enabling two-armed robots to handle complex real-world tasks with less training data. I've done research internships at Google DeepMind and Amazon Robotics, and I hold an M.S. in Computer Science from UCLA and a B.S. in Computer Science from UW–Madison.`,
+  bio: `I'm a final-year PhD candidate at the <a href="https://www.usc.edu/" target="_blank" rel="noopener">University of Southern California</a>, advised by Prof. <a href="https://uscresl.org/principal-investigator/" target="_blank" rel="noopener">Gaurav Sukhatme</a> and working closely with Prof. <a href="https://danielseita.github.io/" target="_blank" rel="noopener">Daniel Seita</a>. My research focuses on developing 3D representations for sample-efficient robot learning, with an emphasis on bimanual manipulation, enabling robots to perform complex real-world tasks with less training data. I've completed two research internships at Google DeepMind and one at Amazon Robotics. I hold an M.S. in Computer Science from UCLA and a B.S. in Computer Science from UW–Madison.`,
   researchInterests: [
     "Robotic Bimanual Manipulation",
     "Imitation Learning",

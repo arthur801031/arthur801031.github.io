@@ -3,7 +3,7 @@ import SectionHeader from "./SectionHeader";
 
 export default function Awards() {
   return (
-    <section className="py-12 sm:py-16 bg-surface">
+    <section className="py-12 sm:py-16">
       <div className="max-w-5xl mx-auto px-4 sm:px-6">
         <SectionHeader id="awards" title="Awards" />
         <div className="grid gap-4 sm:grid-cols-2">

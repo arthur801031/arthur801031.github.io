@@ -12,6 +12,19 @@ export interface Publication {
 export const publications: Publication[] = [
   {
     title:
+      "ExStereo: Lifting 2D Vision-Language-Action Models to 3D with Explicit Stereo Representations",
+    authors:
+      "<u>I-Chun Arthur Liu</u><strong>*</strong>, Jason Chen<strong>*</strong>, Gaurav S. Sukhatme, Daniel Seita",
+    venue: "In Submission, 2026",
+    year: 2026,
+    gif: "/gifs/exstereo_small.gif",
+    links: [
+      { label: "arXiv", url: "https://arxiv.org/abs/2610.04805" },
+      { label: "Project", url: "https://exstereo-vla.github.io/ExStereo/" },
+    ],
+  },
+  {
+    title:
       "CLAMP: Contrastive Learning for 3D Multi-View Action-Conditioned Robotic Manipulation Pretraining",
     authors:
       "<u>I-Chun Arthur Liu</u>, Krzysztof Choromanski, Sandy Huang, Connor Schenck",

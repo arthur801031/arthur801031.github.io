@@ -11,12 +11,12 @@ export default function Home() {
   return (
     <>
       <Navbar />
-      <main>
+      <main className="[&>section:nth-of-type(even)]:bg-surface">
         <Hero />
         <div className="section-divider max-w-5xl mx-auto" />
         <News />
-        <Publications />
         <Experience />
+        <Publications />
         <Awards />
         <Service />
       </main>
