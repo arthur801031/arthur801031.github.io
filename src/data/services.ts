@@ -43,16 +43,16 @@ export const talks: TalkEntry[] = [
   {
     year: "2026",
     items: [
-      "Google DeepMind: resarch presentation on my project (Nov.)",
+      "Google DeepMind: Internal research presentation (Nov.)",
       "ICLR Expo Talk with the Robot Vision Team from Google DeepMind: invited talk on CLAMP (Apr.)",
-      "Google DeepMind: research presentation on CLAMP (Mar.)",
+      "Google DeepMind: Research presentation on CLAMP (Mar.)",
       "USC PhD Thesis Proposal: “3D Representations for Sample‑Efficient Robotic Bimanual Manipulation” (Feb.)",
     ],
   },
   {
     year: "2025",
     items: [
-      "Google DeepMind: research presentation on D‑CODA (Jul.)",
+      "Google DeepMind: Research presentation on D‑CODA (Jul.)",
       "USC PhD Qualifying Exam: “VoxAct‑B: Voxel‑Based Acting and Stabilizing Policy for Bimanual Manipulation” (Mar.)",
     ],
   },

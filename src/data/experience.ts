@@ -16,12 +16,12 @@ export const experiences: Experience[] = [
     roles: [
       {
         title: "Student Researcher",
-        periods: ["Jun. 25 – Dec. 25", "Jun. 26 – Nov. 26"],
+        periods: ["Jun. 26 – Nov. 26", "Jun. 25 – Dec. 25"],
       },
     ],
   },
   {
-    organization: "USC RESL",
+    organization: "USC",
     logo: "/images/logos/usc.png",
     roles: [
       { title: "Ph.D. Researcher", periods: ["Aug. 23 – Present"] },
